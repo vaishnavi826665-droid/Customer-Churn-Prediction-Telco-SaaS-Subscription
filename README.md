@@ -1,4 +1,4 @@
-# Customer Churn Prediction — Telco SaaS Subscription
+#Customer Churn Prediction Using Logistic Regression (ML)                                                                                   
 ### Logistic Regression | IE 7275: Data Mining in Engineering — Northeastern University
 
 ---
